@@ -1,0 +1,3 @@
+K key:__rand_int__ VXK
+L mylist
+H myhash 20 element:__rand_int__ 3 VXK
